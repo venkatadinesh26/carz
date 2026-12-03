@@ -1,0 +1,8 @@
+{
+  "name": "AUTOHUB – Complete Car Spare Parts Store",
+  "description": "Everything Your Car Needs, All in One Place. Discover, compare, purchase, and track exterior and interior car spare parts with vehicle compatibility matching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
